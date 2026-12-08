@@ -5,9 +5,9 @@
 class Sequence < Formula
   desc "Command-line interface for Sequence media workflows"
   homepage "https://sequencetool.com/docs/cli"
-  url "https://github.com/rockstarsunlimited/sequencetool/releases/download/cli-v1.4.0/sq-macos-arm64.zip"
-  version "1.4.0"
-  sha256 "14318cfc3738f7c7cbca4926fd66bf1ddeec4e995e22cdbcdc0f707fec06db6a"
+  url "https://github.com/rockstarsunlimited/sequencetool/releases/download/cli-v1.4.1/sq-macos-arm64.zip"
+  version "1.4.1"
+  sha256 "676fb11eba2fd60f9b42f171b77e9e42b6c63a9fdc8869f9b7841fce5dd2654e"
   license "LicenseRef-Sequence-Proprietary"
 
   depends_on arch: :arm64
@@ -27,7 +27,7 @@ class Sequence < Formula
   end
 
   test do
-    assert_match "sq 1.4.0", shell_output("#{bin}/sq --version")
+    assert_match "sq 1.4.1", shell_output("#{bin}/sq --version")
     assert_match "project.list", shell_output("#{bin}/sq actions list")
   end
 end
